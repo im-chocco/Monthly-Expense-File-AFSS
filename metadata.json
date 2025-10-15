@@ -1,0 +1,5 @@
+{
+  "name": "Institute Financial Tracker",
+  "description": "A financial tracker for an educational institute to manage monthly setup, daily income/expense transactions, and view real-time financial summaries.",
+  "requestFramePermissions": []
+}
